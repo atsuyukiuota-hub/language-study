@@ -284,7 +284,7 @@
 // フレーズデータ
 // ============================================================
 // 各テーマのバッチ（PHRASES[theme] の各要素）が対象とする月。新しい月を追加したら末尾に追記する。
-const BATCH_MONTHS = ['2026-07', '2026-08', '2026-10'];
+const BATCH_MONTHS = ['2026-07', '2026-08', '2026-10', '2026-11'];
 
 const PHRASES = {
 
@@ -423,6 +423,34 @@ business: [
   { ja:"引き続きよろしくお願いいたします。", en:"I look forward to continuing to work with you.", zh:"今后也请多多关照。", pinyin:"Jīnhòu yě qǐng duōduō guānzhào." },
   { ja:"年末に向けて業務が立て込んでいます。", en:"Work is getting busy toward the end of the year.", zh:"临近年底，工作越来越忙。", pinyin:"Línjìn niándǐ, gōngzuò yuè lái yuè máng." },
   { ja:"来週の定例会議は中止です。", en:"Next week's regular meeting is canceled.", zh:"下周的例会取消了。", pinyin:"Xià zhōu de lìhuì qǔxiāo le." }
+],
+[
+  // --- 2026年11月分 追加フレーズ ---
+  { ja:"忘年会の幹事をお願いできますか？", en:"Could you be the organizer of the year-end party?", zh:"能请您担任忘年会的负责人吗？", pinyin:"Néng qǐng nín dānrèn wàngniánhuì de fùzérén ma?" },
+  { ja:"今年の忘年会はいつにしましょうか？", en:"When shall we hold this year's year-end party?", zh:"今年的忘年会定在什么时候呢？", pinyin:"Jīnnián de wàngniánhuì dìng zài shénme shíhou ne?" },
+  { ja:"年末の挨拶回りのスケジュールを組みましょう。", en:"Let's set up the schedule for year-end greetings visits.", zh:"让我们安排一下年末拜访问候的日程吧。", pinyin:"Ràng wǒmen ānpái yīxià niánmò bàifǎng wènhòu de rìchéng ba." },
+  { ja:"来年度の予算案を提出してください。", en:"Please submit the budget proposal for next fiscal year.", zh:"请提交下一财年的预算方案。", pinyin:"Qǐng tíjiāo xià yī cáinián de yùsuàn fāng'àn." },
+  { ja:"今年も大変お世話になりました。", en:"Thank you very much for your support this year.", zh:"今年也非常感谢您的关照。", pinyin:"Jīnnián yě fēicháng gǎnxiè nín de guānzhào." },
+  { ja:"年内にご対応いただけますと助かります。", en:"It would help if you could handle this within the year.", zh:"如果能在年内处理完就太好了。", pinyin:"Rúguǒ néng zài niánnèi chǔlǐ wán jiù tài hǎo le." },
+  { ja:"勤労感謝の日はお休みをいただきます。", en:"We will be closed on Labor Thanksgiving Day.", zh:"劳动感谢日我们将休息。", pinyin:"Láodòng gǎnxiè rì wǒmen jiāng xiūxi." },
+  { ja:"ブラックフライデーのセール企画を進めています。", en:"We are proceeding with the Black Friday sale plan.", zh:"我们正在推进黑色星期五的促销方案。", pinyin:"Wǒmen zhèngzài tuījìn hēisè xīngqīwǔ de cùxiāo fāng'àn." },
+  { ja:"年末商戦に向けて在庫を確保してください。", en:"Please secure inventory for the year-end sales season.", zh:"请为年末促销季确保库存。", pinyin:"Qǐng wèi niánmò cùxiāo jì quèbǎo kùcún." },
+  { ja:"今月末までに契約を締結したいです。", en:"I would like to conclude the contract by the end of this month.", zh:"我想在本月底之前签订合同。", pinyin:"Wǒ xiǎng zài běn yuè dǐ zhīqián qiāndìng hétong." },
+  { ja:"年末調整の書類を提出してください。", en:"Please submit the year-end tax adjustment documents.", zh:"请提交年末调整的资料。", pinyin:"Qǐng tíjiāo niánmò tiáozhěng de zīliào." },
+  { ja:"来年の計画について話し合いましょう。", en:"Let's discuss the plans for next year.", zh:"让我们来讨论一下明年的计划吧。", pinyin:"Ràng wǒmen lái tǎolùn yīxià míngnián de jìhuà ba." },
+  { ja:"今年の目標達成率を教えてください。", en:"Please tell me this year's goal achievement rate.", zh:"请告诉我今年的目标达成率。", pinyin:"Qǐng gàosù wǒ jīnnián de mùbiāo dáchéng lǜ." },
+  { ja:"取引先への年末のご挨拶を準備します。", en:"I will prepare year-end greetings for our clients.", zh:"我来准备给客户的年末问候。", pinyin:"Wǒ lái zhǔnbèi gěi kèhù de niánmò wènhòu." },
+  { ja:"忙しい時期なので人員を増やしましょう。", en:"Since it's a busy season, let's increase staffing.", zh:"因为是繁忙时期，我们增加一些人手吧。", pinyin:"Yīnwèi shì fánmáng shíqī, wǒmen zēngjiā yīxiē rénshǒu ba." },
+  { ja:"新しい顧客を紹介していただけますか？", en:"Could you introduce me to a new client?", zh:"能给我介绍一位新客户吗？", pinyin:"Néng gěi wǒ jièshào yī wèi xīn kèhù ma?" },
+  { ja:"今年最後の請求書を発行します。", en:"I will issue this year's final invoice.", zh:"我来开具今年最后一张发票。", pinyin:"Wǒ lái kāijù jīnnián zuìhòu yī zhāng fāpiào." },
+  { ja:"年明けの打ち合わせを設定しましょう。", en:"Let's set up a meeting for the new year.", zh:"让我们安排新年后的会议吧。", pinyin:"Ràng wǒmen ānpái xīnnián hòu de huìyì ba." },
+  { ja:"冬のボーナスはいつ支給されますか？", en:"When will the winter bonus be paid?", zh:"冬季奖金什么时候发放？", pinyin:"Dōngjì jiǎngjīn shénme shíhou fāfàng?" },
+  { ja:"今年の振り返りミーティングを行います。", en:"We will hold a retrospective meeting for this year.", zh:"我们将召开今年的总结会议。", pinyin:"Wǒmen jiāng zhàokāi jīnnián de zǒngjié huìyì." },
+  { ja:"年末年始の営業予定を確認してください。", en:"Please check the business schedule for the year-end and New Year holidays.", zh:"请确认年末年初的营业安排。", pinyin:"Qǐng quèrèn niánmò niánchū de yíngyè ānpái." },
+  { ja:"寒くなってきたので体調に気をつけてください。", en:"It's getting cold, so please take care of your health.", zh:"天气渐渐冷了，请注意身体。", pinyin:"Tiānqì jiànjiàn lěng le, qǐng zhùyì shēntǐ." },
+  { ja:"来期の人員計画を検討しています。", en:"We are considering the staffing plan for next term.", zh:"我们正在研究下期的人员计划。", pinyin:"Wǒmen zhèngzài yánjiū xià qī de rényuán jìhuà." },
+  { ja:"今年度の総括ミーティングを行いましょう。", en:"Let's hold a wrap-up meeting for this fiscal year.", zh:"让我们召开本财年的总结会议吧。", pinyin:"Ràng wǒmen zhàokāi běn cáinián de zǒngjié huìyì ba." },
+  { ja:"1年間ありがとうございました。来年もよろしくお願いします。", en:"Thank you for this past year. I look forward to working with you again next year.", zh:"这一年非常感谢。明年也请多多关照。", pinyin:"Zhè yī nián fēicháng gǎnxiè. Míngnián yě qǐng duōduō guānzhào." }
 ]
 ],
 
@@ -560,6 +588,34 @@ travel: [
   { ja:"もう少し安いものはありますか？", en:"Do you have anything a little cheaper?", zh:"有稍微便宜一点的吗？", pinyin:"Yǒu shāowēi piányi yìdiǎn de ma?" },
   { ja:"雨が降りそうなので傘を買いたいです。", en:"It looks like rain, so I want to buy an umbrella.", zh:"好像要下雨了，我想买把伞。", pinyin:"Hǎoxiàng yào xià yǔ le, wǒ xiǎng mǎi bǎ sǎn." },
   { ja:"素敵な旅になりました。", en:"It has been a wonderful trip.", zh:"这是一次美好的旅行。", pinyin:"Zhè shì yí cì měihǎo de lǚxíng." }
+],
+[
+  // --- 2026年11月分 追加フレーズ ---
+  { ja:"紅葉のライトアップはいつからですか？", en:"When does the autumn leaves light-up start?", zh:"红叶点灯活动从什么时候开始？", pinyin:"Hóngyè diǎndēng huódòng cóng shénme shíhou kāishǐ?" },
+  { ja:"温泉に入りたいです。", en:"I would like to take a hot spring bath.", zh:"我想泡温泉。", pinyin:"Wǒ xiǎng pào wēnquán." },
+  { ja:"露天風呂はありますか？", en:"Do you have an open-air bath?", zh:"有露天温泉吗？", pinyin:"Yǒu lùtiān wēnquán ma?" },
+  { ja:"雪が降りそうですね。", en:"It looks like it's going to snow.", zh:"好像要下雪了呢。", pinyin:"Hǎoxiàng yào xià xuě le ne." },
+  { ja:"イルミネーションを見に行きましょう。", en:"Let's go see the illuminations.", zh:"我们去看灯饰吧。", pinyin:"Wǒmen qù kàn dēngshì ba." },
+  { ja:"防寒着を持ってきましたか？", en:"Did you bring warm clothing?", zh:"您带防寒衣物了吗？", pinyin:"Nín dài fánghán yīwù le ma?" },
+  { ja:"冬用のタイヤに交換しましたか？", en:"Have you changed to winter tires?", zh:"换上冬季轮胎了吗？", pinyin:"Huàn shàng dōngjì lúntāi le ma?" },
+  { ja:"この時期の気温はどのくらいですか？", en:"What is the temperature like around this time?", zh:"这个时期的气温大概是多少？", pinyin:"Zhège shíqī de qìwēn dàgài shì duōshǎo?" },
+  { ja:"鍋料理が食べられるお店はありますか？", en:"Is there a restaurant that serves hot pot?", zh:"有可以吃火锅的店吗？", pinyin:"Yǒu kěyǐ chī huǒguō de diàn ma?" },
+  { ja:"クリスマスマーケットはどこで開催されますか？", en:"Where is the Christmas market held?", zh:"圣诞市场在哪里举办？", pinyin:"Shèngdàn shìchǎng zài nǎlǐ jǔbàn?" },
+  { ja:"スキー場までの行き方を教えてください。", en:"Could you tell me how to get to the ski resort?", zh:"请告诉我怎么去滑雪场。", pinyin:"Qǐng gàosù wǒ zěnme qù huáxuěchǎng." },
+  { ja:"年末年始の便は予約済みですか？", en:"Have you already booked a flight for the New Year holidays?", zh:"年末年初的航班预订好了吗？", pinyin:"Niánmò niánchū de hángbān yùdìng hǎo le ma?" },
+  { ja:"この道は雪で通行止めになっていますか？", en:"Is this road closed due to snow?", zh:"这条路因下雪封路了吗？", pinyin:"Zhè tiáo lù yīn xià xuě fēnglù le ma?" },
+  { ja:"温かい飲み物をください。", en:"A hot drink, please.", zh:"请给我一杯热饮。", pinyin:"Qǐng gěi wǒ yī bēi rèyǐn." },
+  { ja:"滑りやすいので気をつけてください。", en:"Please be careful, it's slippery.", zh:"地面很滑，请小心。", pinyin:"Dìmiàn hěn huá, qǐng xiǎoxīn." },
+  { ja:"暖房の効いた部屋をお願いします。", en:"A room with good heating, please.", zh:"请给我暖气效果好的房间。", pinyin:"Qǐng gěi wǒ nuǎnqì xiàoguǒ hǎo de fángjiān." },
+  { ja:"お歳暮を送りたいのですが。", en:"I would like to send a year-end gift.", zh:"我想寄送年末礼品。", pinyin:"Wǒ xiǎng jìsòng niánmò lǐpǐn." },
+  { ja:"紅葉はもう終わってしまいましたか？", en:"Has the autumn foliage season already ended?", zh:"红叶季已经结束了吗？", pinyin:"Hóngyè jì yǐjīng jiéshù le ma?" },
+  { ja:"初雪はいつ頃降りますか？", en:"Around when does the first snow fall?", zh:"初雪大概什么时候下？", pinyin:"Chūxuě dàgài shénme shíhou xià?" },
+  { ja:"防寒用の手袋を買いたいです。", en:"I would like to buy gloves for the cold.", zh:"我想买御寒的手套。", pinyin:"Wǒ xiǎng mǎi yùhán de shǒutào." },
+  { ja:"温泉卵を食べてみたいです。", en:"I would like to try a hot-spring egg.", zh:"我想尝尝温泉蛋。", pinyin:"Wǒ xiǎng chángchang wēnquán dàn." },
+  { ja:"この時期は観光客が多いですか？", en:"Are there many tourists around this time?", zh:"这个时期游客多吗？", pinyin:"Zhège shíqī yóukè duō ma?" },
+  { ja:"年末は道が混みますか？", en:"Are the roads crowded at the end of the year?", zh:"年末道路会拥堵吗？", pinyin:"Niánmò dàolù huì yōngdǔ ma?" },
+  { ja:"マフラーを忘れてしまいました。", en:"I forgot my scarf.", zh:"我把围巾忘带了。", pinyin:"Wǒ bǎ wéijīn wàng dài le." },
+  { ja:"寒い中案内してくれてありがとうございました。", en:"Thank you for showing me around in the cold.", zh:"谢谢您在寒冷中为我带路。", pinyin:"Xièxiè nín zài hánlěng zhōng wèi wǒ dàilù." }
 ]
 ],
 
@@ -690,6 +746,34 @@ accounting: [
   { ja:"金融機関との面談に同席します。", en:"I will attend the meeting with the bank.", zh:"我将陪同出席与金融机构的面谈。", pinyin:"Wǒ jiāng péitóng chūxí yǔ jīnróng jīgòu de miàntán." },
   { ja:"決算前に節税策を検討しましょう。", en:"Let's consider tax-saving measures before closing.", zh:"让我们在决算前研究节税措施吧。", pinyin:"Ràng wǒmen zài juésuàn qián yánjiū jiéshuì cuòshī ba." },
   { ja:"数字の根拠を説明していただけますか？", en:"Could you explain the basis for these figures?", zh:"能说明一下这些数字的依据吗？", pinyin:"Néng shuōmíng yīxià zhèxiē shùzì de yījù ma?" }
+],
+[
+  // --- 2026年11月分 追加フレーズ ---
+  { ja:"年末調整の計算を始めましょう。", en:"Let's start the year-end tax adjustment calculations.", zh:"让我们开始年末调整的计算吧。", pinyin:"Ràng wǒmen kāishǐ niánmò tiáozhěng de jìsuàn ba." },
+  { ja:"保険料控除証明書は届きましたか？", en:"Has the insurance premium deduction certificate arrived?", zh:"保险费扣除证明书到了吗？", pinyin:"Bǎoxiǎnfèi kòuchú zhèngmíngshū dào le ma?" },
+  { ja:"扶養控除等申告書を確認してください。", en:"Please check the dependent exemption declaration form.", zh:"请确认抚养扣除等申报书。", pinyin:"Qǐng quèrèn fǔyǎng kòuchú děng shēnbàoshū." },
+  { ja:"生命保険料控除の対象かどうか確認します。", en:"I will check whether it qualifies for the life insurance premium deduction.", zh:"我来确认是否符合人寿保险费扣除的对象。", pinyin:"Wǒ lái quèrèn shìfǒu fúhé rénshòu bǎoxiǎnfèi kòuchú de duìxiàng." },
+  { ja:"年末調整後の差額を計算してください。", en:"Please calculate the difference after the year-end tax adjustment.", zh:"请计算年末调整后的差额。", pinyin:"Qǐng jìsuàn niánmò tiáozhěng hòu de chā'é." },
+  { ja:"給与所得者の基礎控除申告書を提出してください。", en:"Please submit the basic exemption declaration form for employment income earners.", zh:"请提交工薪所得者的基础扣除申报书。", pinyin:"Qǐng tíjiāo gōngxīn suǒdézhě de jīchǔ kòuchú shēnbàoshū." },
+  { ja:"ふるさと納税は年内の寄付が対象です。", en:"Hometown tax donations must be made within the calendar year to qualify.", zh:"故乡纳税以年内的捐款为适用对象。", pinyin:"Gùxiāng nàshuì yǐ niánnèi de juānkuǎn wéi shìyòng duìxiàng." },
+  { ja:"寄附金控除の対象になるか確認しましょう。", en:"Let's check whether it qualifies for the donation deduction.", zh:"让我们确认一下是否符合捐款扣除的对象吧。", pinyin:"Ràng wǒmen quèrèn yīxià shìfǒu fúhé juānkuǎn kòuchú de duìxiàng ba." },
+  { ja:"法定調書の作成を進めています。", en:"We are proceeding with preparing the statutory report.", zh:"我们正在推进法定申报资料的制作。", pinyin:"Wǒmen zhèngzài tuījìn fǎdìng shēnbào zīliào de zhìzuò." },
+  { ja:"冬季ボーナスの所得税を計算してください。", en:"Please calculate the income tax on the winter bonus.", zh:"请计算冬季奖金的所得税。", pinyin:"Qǐng jìsuàn dōngjì jiǎngjīn de suǒdéshuì." },
+  { ja:"中間決算の準備を進めましょう。", en:"Let's proceed with preparing the interim financial results.", zh:"让我们推进中期决算的准备工作吧。", pinyin:"Ràng wǒmen tuījìn zhōngqī juésuàn de zhǔnbèi gōngzuò ba." },
+  { ja:"今期の業績見込みをまとめてください。", en:"Please summarize the projected results for this term.", zh:"请汇总本期的业绩预测。", pinyin:"Qǐng huìzǒng běn qī de yèjì yùcè." },
+  { ja:"来年度の税制改正の動向を確認します。", en:"I will check the trends in next year's tax reform.", zh:"我来确认明年度税制改革的动向。", pinyin:"Wǒ lái quèrèn míng niándù shuìzhì gǎigé de dòngxiàng." },
+  { ja:"年末までに固定資産を購入するか検討します。", en:"We will consider whether to purchase fixed assets before the end of the year.", zh:"我们将研究是否在年末前购入固定资产。", pinyin:"Wǒmen jiāng yánjiū shìfǒu zài niánmò qián gòurù gùdìng zīchǎn." },
+  { ja:"棚卸資産の数量を確認してください。", en:"Please check the quantity of inventory assets.", zh:"请确认存货资产的数量。", pinyin:"Qǐng quèrèn cúnhuò zīchǎn de shùliàng." },
+  { ja:"年次決算に向けて経費を整理しましょう。", en:"Let's organize expenses in preparation for the annual closing.", zh:"让我们为年度决算整理费用吧。", pinyin:"Ràng wǒmen wèi niándù juésuàn zhěnglǐ fèiyòng ba." },
+  { ja:"給与計算システムの年末調整機能を確認します。", en:"I will check the year-end tax adjustment function of the payroll system.", zh:"我来确认工资计算系统的年末调整功能。", pinyin:"Wǒ lái quèrèn gōngzī jìsuàn xìtǒng de niánmò tiáozhěng gōngnéng." },
+  { ja:"住宅ローン控除の適用要件を確認してください。", en:"Please check the eligibility requirements for the mortgage deduction.", zh:"请确认住房贷款扣除的适用条件。", pinyin:"Qǐng quèrèn zhùfáng dàikuǎn kòuchú de shìyòng tiáojiàn." },
+  { ja:"年末調整の対象者をリストアップしてください。", en:"Please list the employees subject to the year-end tax adjustment.", zh:"请列出适用年末调整的人员。", pinyin:"Qǐng lièchū shìyòng niánmò tiáozhěng de rényuán." },
+  { ja:"控除証明書が届かない場合は再発行を依頼してください。", en:"If the deduction certificate does not arrive, please request a reissue.", zh:"如果扣除证明书没有寄到，请申请重新发放。", pinyin:"Rúguǒ kòuchú zhèngmíngshū méiyǒu jìdào, qǐng shēnqǐng chóngxīn fāfàng." },
+  { ja:"年末調整で過不足税額を精算します。", en:"We will settle the overpaid or underpaid tax through the year-end adjustment.", zh:"我们将通过年末调整来结算多缴或少缴的税款。", pinyin:"Wǒmen jiāng tōngguò niánmò tiáozhěng lái jiésuàn duō jiǎo huò shǎo jiǎo de shuìkuǎn." },
+  { ja:"翌年の見積資料を準備しましょう。", en:"Let's prepare the estimate documents for next year.", zh:"让我们准备明年的预算估算资料吧。", pinyin:"Ràng wǒmen zhǔnbèi míngnián de yùsuàn gūsuàn zīliào ba." },
+  { ja:"経理業務の年末繁忙期に備えましょう。", en:"Let's prepare for the year-end busy season in accounting work.", zh:"让我们为财务工作的年末繁忙期做好准备吧。", pinyin:"Ràng wǒmen wèi cáiwù gōngzuò de niánmò fánmáng qī zuò hǎo zhǔnbèi ba." },
+  { ja:"税理士に年末調整の相談をしましょう。", en:"Let's consult a tax accountant about the year-end tax adjustment.", zh:"让我们向税务师咨询年末调整的事情吧。", pinyin:"Ràng wǒmen xiàng shuìwùshī zīxún niánmò tiáozhěng de shìqíng ba." },
+  { ja:"今年最後の月次決算を締めましょう。", en:"Let's close this year's final monthly financial statement.", zh:"让我们结清今年最后一次月度决算吧。", pinyin:"Ràng wǒmen jiéqīng jīnnián zuìhòu yī cì yuèdù juésuàn ba." }
 ]
 ],
 
@@ -820,6 +904,34 @@ parenting: [
   { ja:"正直に話してくれてありがとう。", en:"Thank you for telling me honestly.", zh:"谢谢你老实告诉我。", pinyin:"Xièxie nǐ lǎoshi gàosu wǒ." },
   { ja:"きょうだいで仲良くしてね。", en:"Please get along with your siblings.", zh:"兄弟姐妹要好好相处哦。", pinyin:"Xiōngdì jiěmèi yào hǎohǎo xiāngchǔ o." },
   { ja:"あなたのことを誇りに思うよ。", en:"I'm proud of you.", zh:"我为你感到骄傲。", pinyin:"Wǒ wèi nǐ gǎndào jiāo'ào." }
+],
+[
+  // --- 2026年11月分 追加フレーズ ---
+  { ja:"七五三のお参りに行こうね。", en:"Let's go to the shrine for the Shichi-Go-San celebration.", zh:"我们去参拜七五三吧。", pinyin:"Wǒmen qù cānbài qī wǔ sān ba." },
+  { ja:"着物を着て写真を撮ろうね。", en:"Let's wear a kimono and take a photo.", zh:"我们穿上和服拍照吧。", pinyin:"Wǒmen chuān shàng héfú pāizhào ba." },
+  { ja:"千歳飴をもらったね。", en:"You got some chitose-ame candy.", zh:"你拿到了千岁糖呢。", pinyin:"Nǐ nádào le qiānsuì táng ne." },
+  { ja:"インフルエンザの予防接種に行こうね。", en:"Let's go get the flu vaccination.", zh:"我们去打流感预防针吧。", pinyin:"Wǒmen qù dǎ liúgǎn yùfáng zhēn ba." },
+  { ja:"マスクをつけて出かけようね。", en:"Let's put on a mask before we go out.", zh:"戴上口罩再出门吧。", pinyin:"Dài shàng kǒuzhào zài chūmén ba." },
+  { ja:"持久走大会、頑張ってね。", en:"Good luck at the long-distance running event.", zh:"长跑比赛加油哦。", pinyin:"Chángpǎo bǐsài jiāyóu ō." },
+  { ja:"こたつでみかんを食べようか。", en:"Shall we eat tangerines under the kotatsu?", zh:"我们在被炉里吃橘子吧。", pinyin:"Wǒmen zài bèilú lǐ chī júzi ba." },
+  { ja:"焼き芋を作ってみようか。", en:"Shall we try making roasted sweet potatoes?", zh:"我们来做烤红薯吧。", pinyin:"Wǒmen lái zuò kǎo hóngshǔ ba." },
+  { ja:"サンタさんに何をお願いする？", en:"What are you going to ask Santa for?", zh:"你要向圣诞老人许什么愿？", pinyin:"Nǐ yào xiàng Shèngdàn lǎorén xǔ shénme yuàn?" },
+  { ja:"クリスマスプレゼントは何がいい？", en:"What would you like for a Christmas present?", zh:"你想要什么圣诞礼物？", pinyin:"Nǐ xiǎng yào shénme Shèngdàn lǐwù?" },
+  { ja:"学芸会の発表、楽しみだね。", en:"I'm looking forward to your school performance.", zh:"真期待学艺会的表演呢。", pinyin:"Zhēn qídài xuéyìhuì de biǎoyǎn ne." },
+  { ja:"セリフは覚えられた？", en:"Have you memorized your lines?", zh:"台词记住了吗？", pinyin:"Táicí jìzhù le ma?" },
+  { ja:"お父さんとお母さんにありがとうを言おうね。", en:"Let's say thank you to Daddy and Mommy.", zh:"我们对爸爸妈妈说谢谢吧。", pinyin:"Wǒmen duì bàba māma shuō xièxie ba." },
+  { ja:"読書週間だから本を読もうね。", en:"It's reading week, so let's read a book.", zh:"因为是读书周，我们来读书吧。", pinyin:"Yīnwèi shì dúshū zhōu, wǒmen lái dúshū ba." },
+  { ja:"手洗いとうがいを忘れずにね。", en:"Don't forget to wash your hands and gargle.", zh:"别忘了洗手和漱口哦。", pinyin:"Bié wàng le xǐshǒu hé shùkǒu ō." },
+  { ja:"風邪の症状はある？", en:"Do you have any cold symptoms?", zh:"有感冒的症状吗？", pinyin:"Yǒu gǎnmào de zhèngzhuàng ma?" },
+  { ja:"あたたかい服を着て行こうね。", en:"Let's wear warm clothes.", zh:"穿暖和的衣服再出去吧。", pinyin:"Chuān nuǎnhuo de yīfu zài chūqù ba." },
+  { ja:"もうすぐ冬休みだね、楽しみ？", en:"Winter break is coming soon, are you excited?", zh:"马上就要放寒假了，期待吗？", pinyin:"Mǎshàng jiù yào fàng hánjià le, qídài ma?" },
+  { ja:"冬眠する動物について調べてみようか。", en:"Shall we look up animals that hibernate?", zh:"我们来查查冬眠的动物吧。", pinyin:"Wǒmen lái chá chá dōngmián de dòngwù ba." },
+  { ja:"落ち葉のじゅうたんを歩いてみよう。", en:"Let's walk on the carpet of fallen leaves.", zh:"我们在落叶地毯上走走吧。", pinyin:"Wǒmen zài luòyè dìtǎn shàng zǒu zǒu ba." },
+  { ja:"木の実を集めてみようか。", en:"Shall we try collecting some nuts?", zh:"我们来收集一些果实吧。", pinyin:"Wǒmen lái shōují yīxiē guǒshí ba." },
+  { ja:"手袋をなくさないようにね。", en:"Be careful not to lose your gloves.", zh:"小心别把手套弄丢了。", pinyin:"Xiǎoxīn bié bǎ shǒutào nòng diū le." },
+  { ja:"お部屋をあたたかくしようね。", en:"Let's warm up the room.", zh:"我们把房间弄暖和吧。", pinyin:"Wǒmen bǎ fángjiān nòng nuǎnhuo ba." },
+  { ja:"今年も残り少なくなってきたね。", en:"There isn't much of this year left, is there?", zh:"今年也剩下不多了呢。", pinyin:"Jīnnián yě shèng xià bù duō le ne." },
+  { ja:"今日も一日ありがとう、おやすみ。", en:"Thank you for today too, good night.", zh:"今天也谢谢你，晚安。", pinyin:"Jīntiān yě xièxie nǐ, wǎn'ān." }
 ]
 ]
 
